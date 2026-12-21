@@ -1,0 +1,4 @@
+variable "ssh_cidr" {
+  description = "Public IP allowed to SSH into EC2"
+  type        = string
+}
